@@ -1,0 +1,438 @@
+ :root {
+      --primary-orange: #d96a26;
+      --bg-orange-light: #fff3eb;
+      --text-dark-brown: #4a2810;
+      --text-muted-grey: #70645a;
+    }
+body{
+    font-family: sans-serif;
+}
+
+
+.title {
+    background-color: #FCEADB;
+    color: #EA580C;
+}
+.hero-image-wrapper {
+    position: relative;
+    padding: 40px;
+    display: inline-block;
+    width: 100%;
+}
+
+.image-white-card {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 32px;
+    box-shadow: 0px 20px 50px rgba(0, 0, 0, 0.06);
+    position: relative;
+    z-index: 2;
+}
+
+.dashboard-img {
+    border-radius: 20px;
+    width: 100%;
+    display: block;
+}
+
+.decorative-bg-shape {
+    position: absolute;
+    top: 20px;
+    left: 60px;
+    right: 20px;
+    bottom: 50px;
+    background-color: #FCEBE2;
+    border-radius: 32px;
+    z-index: 1;
+}
+
+.floating-badge {
+    position: absolute;
+    background-color: #E05A13;
+    color: #ffffff;
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    box-shadow: 0px 10px 25px rgba(224, 90, 19, 0.35);
+    z-index: 3;
+}
+.demo {
+    border-color: gray;
+}
+
+.demo:hover {
+    border-color: #D74D0C;
+    color: #D74D0C;
+    transition: .2s all;
+}
+.sign:hover {
+    color: #D74D0C;
+    border-color: #D74D0C;
+    transition: .2s all;
+}
+.started {
+    background-color: #D74D0C;
+}
+.started:hover {
+    background-color: #D74D0C;
+    box-shadow: 0 12px 25px rgba(215, 77, 12, 0.35);
+}
+.project:hover {
+    background-color: #D74D0C;
+    box-shadow: 0 12px 25px rgba(215, 77, 12, 0.35);
+    transform: translate(0px, -2px);
+}
+.sec-title {
+    color: #E7560C;
+}
+.com {
+    color: #7C2D12;
+}
+.Services {
+    background-color: #FCEADB;
+    color: #EA580C;
+}
+.sol {
+    padding: 40px;
+}
+.sol:hover {
+    transform: translate(0px, -5px);
+    transition: .2s all;
+    box-shadow: 0 12px 25px rgba(215, 77, 12, 0.1);
+}
+.sol .floating-icon {
+    width: 70px;
+    height: 70px;
+    transition: all 0.3s ease;
+}
+
+.sol:hover .floating-icon {
+    width: 75px;
+    height: 75px;
+}
+.sol:hover .arrow {
+    transform: translatex(4px);
+    transition: .2s all;
+}
+.slides {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 24px;
+    justify-content: space-between;
+}
+/* ==================== تنسيق الـ Tabs العلوية المحدث ==================== */
+
+/* 1. التنسيق الافتراضي للأزرار وهي مش متداس عليها */
+.nav-item .nav-link {
+    color: #6B7280 !important; /* لون رمادي هادي */
+    border: none !important;
+    background-color: transparent !important;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-bottom: 3px solid transparent !important; /* خط شفاف تحت الزر */
+    transition: all 0.3s ease;
+}
+
+/* 2. التنسيق عند تمرير الماوس (Hover) وعند الضغط والتفعيل (Active & Focus) */
+.nav-item .nav-link:hover,
+.nav-item .nav-link.active,
+.nav-item .nav-link:focus {
+    color: #D74D0C !important; /* اللون البرتقالي يثبت هنا */
+    background-color: transparent !important;
+    border-bottom: 3px solid #EA580C !important; /* الخط البرتقالي اللي تحت الكلمة */
+}
+.tech-title {
+    font-size: 24px;
+}
+.text-muted {
+    font-size: 20px;
+}
+.col-md-4:hover {
+    transform: translate(0px, -5px);
+    transition: .2s all;
+    box-shadow: 0 12px 25px rgba(215, 77, 12, 0.1);
+}
+.custom-text-primary {
+      color: var(--primary-orange);
+    }
+
+    .custom-text-dark {
+      color: var(--text-dark-brown);
+    }
+
+    .custom-bg-light {
+      background-color: var(--bg-orange-light);
+    }
+
+    /* تنسيق الكارد الأساسي */
+    .testimonial-card {
+      border-radius: 24px;
+      box-shadow: 0 15px 35px rgba(74, 40, 16, 0.04);
+      border: none !important;
+      background-color: #ffffff;
+      transition: transform 0.3s ease;
+    }
+
+    /* صندوق علامة الاقتباس " */
+    .quote-box {
+      width: 60px;
+      height: 60px;
+      border-radius: 12px;
+      font-size: 32px;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      background-color: #F9E8E0;
+    }
+
+    /* بادج التوثيق Verified */
+    .verified-badge {
+      background-color: var(--bg-orange-light);
+      color: var(--primary-orange);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 8px 16px;
+      border-radius: 20px;
+    }
+
+    .stars-container {
+      color: #ffb800;
+      font-size: 18px;
+    }
+
+    .carousel-indicators {
+      bottom: -45px;
+    }
+
+    .carousel-indicators [data-bs-target] {
+      width: 8px !important;
+      height: 8px !important;
+      border-radius: 50% !important;
+      background-color: #d9cbd0 !important;
+      border: none !important;
+      opacity: 1 !important;
+      margin: 0 4px;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .carousel-indicators .active {
+      background-color: #EA580C !important;
+      border-radius: 5px !important;
+    }
+
+    /* تأثيرات انتقالية ناعمة (Slide + Fade) */
+    .carousel-item {
+      transition: transform 0.6s ease-in-out, opacity 0.6s ease-in-out;
+    }
+.dot:hover {
+    width: 18px;
+    border-radius: 20px;
+}
+.custom-text-primary {
+      color: var(--primary-orange);
+    }
+
+    .custom-text-dark {
+      color: var(--text-dark-brown);
+    }
+
+    .custom-bg-light {
+      background-color: var(--bg-orange-light);
+    }
+
+    /* تخصيص كروت الأسئلة بالكامل لتطابق تصميم الصورة */
+    .faq-container {
+      max-width: 920px;
+    }
+
+    .accordion-item {
+      border: 1px solid rgba(74, 40, 16, 0.05) !important;
+      border-radius: 20px !important;
+      margin-bottom: 20px;
+      background-color: #ffffff;
+      box-shadow: 0 10px 30px rgba(74, 40, 16, 0.02);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+
+    /* زرار السؤال داخل الأكورديون */
+    .accordion-button {
+      background-color: #ffffff !important;
+      color: var(--text-dark-brown) !important;
+      font-weight: 600;
+      font-size: 18px;
+      padding: 24px 28px;
+      box-shadow: none !important;
+      border: none !important;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-align: left;
+    }
+    .faq-chevron-circle {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--bg-orange-light);
+      color: #0a0400;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      flex-shrink: 0;
+      margin-left: 15px;
+      opacity: 50%;
+    }
+
+    .accordion-button:not(.collapsed) .faq-chevron-circle {
+      transform: rotate(180deg);
+      color: #EA580C;
+    }
+    .accordion-body {
+      font-size: 16px;
+      line-height: 1.7;
+      padding: 0 28px 28px 28px;
+      background-color: #ffffff;
+    }
+.custom-text-primary {
+      color: var(--primary-orange);
+    }
+
+    .custom-text-dark {
+      color: var(--text-dark-brown);
+    }
+
+    /* كارد الحاوية الرئيسي */
+    .transform-card {
+      border: none !important;
+      border-radius: 24px !important;
+      overflow: hidden;
+      box-shadow: 0 15px 45px rgba(74, 40, 16, 0.04);
+    }
+
+    /* حقول الإدخال */
+    .form-control {
+      background-color: #f5f5f7 !important;
+      border: 1px solid transparent !important;
+      border-radius: 12px !important;
+      padding: 14px 18px !important;
+      color: var(--text-dark-brown) !important;
+      font-size: 15px;
+      transition: all 0.2s ease;
+    }
+
+    .form-control:focus {
+      background-color: #ffffff !important;
+      border-color: rgba(217, 106, 38, 0.3) !important;
+      box-shadow: 0 0 0 4px rgba(217, 106, 38, 0.1) !important;
+    }
+
+    .form-label {
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--text-dark-brown);
+      margin-bottom: 8px;
+    }
+
+    /* الجزء الأيمن الداكن (لماذا تختار Clarity) */
+    .features-sidebar {
+      background: var(--accent-gradient);
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* أيقونات الميزات الدائرية */
+    .feature-icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background-color: rgba(255, 255, 255, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    /* زر الإرسال البرتقالي */
+    .btn-submit {
+      background: var(--accent-gradient);
+      color: #ffffff !important;
+      border: none;
+      border-radius: 12px;
+      padding: 14px 28px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .btn-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(217, 106, 38, 0.25);
+    }
+
+    /* رسالة تأكيد إرسال النموذج */
+    .success-banner {
+      display: none;
+      background-color: #e6f6ee;
+      color: #1f7a4e;
+      border-radius: 12px;
+      padding: 15px;
+      font-weight: 500;
+      margin-top: 15px;
+    }
+    .card:hover {
+        border-color: rgb(130, 128, 128);
+    }
+    .budget-card {
+      border-radius: 16px !important;
+      padding: 16px 12px;
+      cursor: pointer;
+      background-color: #ffffff;
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .budget-card::file-selector-button {
+        color: #D74D0C;
+        background-color: #D74D0C;
+    }
+    .footer-logo-bg {
+            background-color: #e05314; /* اللون البرتقالي للشعار */
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+        }
+        .tagline {
+            color: #5c677d;
+            max-width: 350px;
+            font-size: 0.95rem;
+        }
+        .social-btn {
+            background-color: #f1f3f5;
+            color: #495057;
+            width: 40px;
+            height: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            text-decoration: none;
+        }
+        .social-btn:hover {
+            background-color: #e9ecef;
+            color: #212529;
+        }
+        .footer-bottom-text {
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
